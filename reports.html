@@ -1,23 +1,21 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Inspection Reports</title>
-    <style>
-        body { font-family: Arial; background: #f4f7f5; margin: 0; }
-        header { background: #245b46; color: white; padding: 20px; text-align: center; }
-        nav { background: #183f32; padding: 15px; text-align: center; }
-        nav a { color: white; text-decoration: none; margin: 20px; }
-        .container { padding: 30px; }
-        table { width: 100%; background: white; border-collapse: collapse; }
-        th, td { padding: 15px; border: 1px solid #ddd; text-align: center; }
-        th { background: #245b46; color: white; }
-    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DwellTrack | Reports</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
 <header>
-    <h1>Inspection Reports</h1>
+    <h1>DwellTrack</h1>
+    <p>Document. Inspect. Protect.</p>
 </header>
 
 <nav>
@@ -25,41 +23,45 @@
     <a href="properties.html">Properties</a>
     <a href="inspection.html">Inspection</a>
     <a href="reports.html">Reports</a>
+    <a href="login.html">Logout</a>
 </nav>
 
 <div class="container">
-    <h2>Property Inspection History</h2>
 
-    <table>
-        <tr>
-            <th>Property</th>
-            <th>Date</th>
-            <th>Condition</th>
-            <th>Issues</th>
-        </tr>
+    <h2>Inspection Reports</h2>
+    <p>View and monitor your property inspection history.</p>
 
-        <tr>
-            <td>Green Villa</td>
-            <td>10-12-2026</td>
-            <td>Good</td>
-            <td>None</td>
-        </tr>
+    <div class="box">
 
-        <tr>
-            <td>City Apartment</td>
-            <td>12-12-2026</td>
-            <td>Fair</td>
-            <td>Water leakage</td>
-        </tr>
+        <h2>Property Inspection History</h2>
 
-        <tr>
-            <td>Lake View House</td>
-            <td>15-12-2026</td>
-            <td>Excellent</td>
-            <td>None</td>
-        </tr>
-    </table>
+        <table>
+            <thead>
+                <tr>
+                    <th>Property</th>
+                    <th>Date</th>
+                    <th>Area Inspected</th>
+                    <th>Condition</th>
+                    <th>Issues</th>
+                </tr>
+            </thead>
+
+            <tbody id="reportTable">
+                <!-- Saved inspection records will appear here -->
+            </tbody>
+        </table>
+
+        <p id="emptyReports" class="empty-message">
+            No inspection records available yet.
+        </p>
+
+    </div>
+
 </div>
+
+<footer>
+    <p>DwellTrack © 2026 | Rental Property Management</p>
+</footer>
 
 </body>
 </html>

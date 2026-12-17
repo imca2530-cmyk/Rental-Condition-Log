@@ -1,114 +1,79 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Rental Condition Log</title>
-
-    <!-- Connecting CSS -->
+    <title>DwellTrack | Dashboard</title>
     <link rel="stylesheet" href="style.css">
-
-    <!-- Connecting JavaScript -->
     <script src="script.js" defer></script>
 </head>
-
 <body>
 
-    <!-- HEADER -->
-    <header>
-        <h1>Rental Condition Log</h1>
-        <p>Document. Inspect. Protect.</p>
-    </header>
+<header>
+    <h1>DwellTrack</h1>
+    <p>Document. Inspect. Protect.</p>
+</header>
 
-    <!-- NAVIGATION BAR -->
-    <nav>
-        <a href="index.html">Dashboard</a>
-        <a href="properties.html">Properties</a>
-        <a href="inspection.html">Inspection</a>
-        <a href="reports.html">Reports</a>
-    </nav>
+<nav>
+    <a href="index.html">Dashboard</a>
+    <a href="properties.html">Properties</a>
+    <a href="inspection.html">Inspection</a>
+    <a href="reports.html">Reports</a>
+    <a href="login.html">Logout</a>
+</nav>
 
-    <!-- MAIN CONTENT -->
-    <div class="container">
+<main class="container">
+    <h2>Dashboard</h2>
+    <p>Welcome to DwellTrack. Manage your rental properties with ease.</p>
 
-        <h2>Welcome to Rental Condition Log!</h2>
-
-        <p>
-            Keep track of your rental properties, inspections
-            and maintenance records in one place.
-        </p>
-
-        <!-- DASHBOARD STATISTICS -->
-        <div class="cards">
-
-            <div class="card">
-                <h2>0</h2>
-                <p>Total Properties</p>
-            </div>
-
-            <div class="card">
-                <h2>0</h2>
-                <p>Inspections Completed</p>
-            </div>
-
-            <div class="card">
-                <h2>0</h2>
-                <p>Issues Reported</p>
-            </div>
-
+    <div class="cards">
+        <div class="card">
+            <h3>Total Properties</h3>
+            <p id="totalProperties">0</p>
         </div>
 
-        <!-- WEBSITE FEATURES -->
-        <h2>Why Use This Website?</h2>
-
-        <div class="property-list">
-
-            <div class="property-item">
-                <h3>Property Management</h3>
-                <p>
-                    Maintain property details, addresses
-                    and tenant information.
-                </p>
-            </div>
-
-            <div class="property-item">
-                <h3>Room Inspection</h3>
-                <p>
-                    Record room conditions, damages
-                    and maintenance issues.
-                </p>
-            </div>
-
-            <div class="property-item">
-                <h3>Condition Tracking</h3>
-                <p>
-                    Monitor the condition of rental
-                    properties over time.
-                </p>
-            </div>
-
-            <div class="property-item">
-                <h3>Inspection Reports</h3>
-                <p>
-                    Maintain and review inspection
-                    history whenever required.
-                </p>
-            </div>
-
+        <div class="card">
+            <h3>Total Inspections</h3>
+            <p id="totalInspections">0</p>
         </div>
 
+        <div class="card">
+            <h3>Recent Reports</h3>
+            <p id="totalReports">0</p>
+        </div>
     </div>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>
-            © 2026 Rental Condition Log.
-            All Rights Reserved.
-        </p>
-    </footer>
+    <section class="box">
+        <h2>Why Use DwellTrack?</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Property Management</h3>
+                <p>Keep all your rental property details organised.</p>
+            </div>
+
+            <div class="card">
+                <h3>Room Inspection</h3>
+                <p>Record the condition of different rooms.</p>
+            </div>
+
+            <div class="card">
+                <h3>Condition Tracking</h3>
+                <p>Monitor property conditions over time.</p>
+            </div>
+
+            <div class="card">
+                <h3>Inspection Reports</h3>
+                <p>View your inspection records in one place.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>DwellTrack © 2026 | Rental Property Management</p>
+</footer>
 
 </body>
 </html>

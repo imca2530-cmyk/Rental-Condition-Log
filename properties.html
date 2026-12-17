@@ -1,23 +1,21 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Properties</title>
-    <style>
-        body { font-family: Arial; background: #f4f7f5; margin: 0; }
-        header { background: #245b46; color: white; padding: 20px; text-align: center; }
-        nav { background: #183f32; padding: 15px; text-align: center; }
-        nav a { color: white; text-decoration: none; margin: 20px; }
-        .container { padding: 30px; }
-        .box { background: white; padding: 25px; border-radius: 10px; max-width: 600px; }
-        input, select { width: 95%; padding: 12px; margin: 10px 0; }
-        button { background: #245b46; color: white; padding: 12px 25px; border: none; cursor: pointer; }
-    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DwellTrack | Properties</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
 <header>
-    <h1>Rental Properties</h1>
+    <h1>DwellTrack</h1>
+    <p>Document. Inspect. Protect.</p>
 </header>
 
 <nav>
@@ -25,13 +23,20 @@
     <a href="properties.html">Properties</a>
     <a href="inspection.html">Inspection</a>
     <a href="reports.html">Reports</a>
+    <a href="login.html">Logout</a>
 </nav>
 
 <div class="container">
+
+    <h2>Rental Properties</h2>
+    <p>Manage and keep track of your rental properties.</p>
+
     <div class="box">
+
         <h2>Add New Property</h2>
 
-        <form>
+        <form id="propertyForm">
+
             <label>Property Name</label>
             <input type="text" placeholder="Enter property name" required>
 
@@ -50,9 +55,21 @@
             </select>
 
             <button type="submit">Add Property</button>
+
         </form>
+
     </div>
+
+    <div class="box">
+        <h2>My Properties</h2>
+        <div id="propertyList"></div>
+    </div>
+
 </div>
+
+<footer>
+    <p>DwellTrack © 2026 | Rental Property Management</p>
+</footer>
 
 </body>
 </html>
