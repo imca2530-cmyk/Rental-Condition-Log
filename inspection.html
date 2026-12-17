@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Property Inspection</title>
+    <style>
+        body { font-family: Arial; background: #f4f7f5; margin: 0; }
+        header { background: #245b46; color: white; padding: 20px; text-align: center; }
+        nav { background: #183f32; padding: 15px; text-align: center; }
+        nav a { color: white; text-decoration: none; margin: 20px; }
+        .container { padding: 30px; }
+        .box { background: white; padding: 25px; border-radius: 10px; max-width: 650px; }
+        input, select, textarea { width: 95%; padding: 12px; margin: 10px 0; }
+        button { background: #245b46; color: white; padding: 12px 25px; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Property Inspection</h1>
+</header>
+
+<nav>
+    <a href="index.html">Dashboard</a>
+    <a href="properties.html">Properties</a>
+    <a href="inspection.html">Inspection</a>
+    <a href="reports.html">Reports</a>
+</nav>
+
+<div class="container">
+    <div class="box">
+        <h2>Record New Inspection</h2>
+
+        <form>
+            <label>Property Name</label>
+            <input type="text" placeholder="Enter property name" required>
+
+            <label>Inspection Date</label>
+            <input type="date" required>
+
+            <label>Area Inspected</label>
+            <select>
+                <option>Living Room</option>
+                <option>Kitchen</option>
+                <option>Bedroom</option>
+                <option>Bathroom</option>
+                <option>Balcony</option>
+                <option>Entire Property</option>
+            </select>
+
+            <label>Overall Condition</label>
+            <select>
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Fair</option>
+                <option>Needs Repair</option>
+            </select>
+
+            <label>Damage / Issues Observed</label>
+            <textarea rows="5" placeholder="Describe any damages or issues..."></textarea>
+
+            <label>Upload Property Photograph</label>
+            <input type="file" accept="image/*">
+
+            <button type="submit">Save Inspection</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
